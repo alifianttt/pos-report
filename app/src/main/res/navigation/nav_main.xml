@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/cash_in_fragment">
+
+    <fragment
+        android:id="@+id/cash_in_fragment"
+        android:name="com.example.baseapp.presentation.ui.ListCashInFragment"
+        android:label="Laporan Uang Masuk"
+        tools:layout="@layout/fragment_list_cash_in_lands">
+        <action
+            android:id="@+id/action_cashFragment_to_reportFragment"
+            app:destination="@id/report_fragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/report_fragment"
+        android:name="com.example.baseapp.presentation.ui.FragmentCreateReport"
+        android:label="Buat Laporan"
+        tools:layout="@layout/fragment_list_cash_in_lands">
+        <argument
+            android:name="id"
+            app:argType="integer"
+            android:defaultValue="0"/>
+        <argument
+            android:name="isEdit"
+            app:argType="boolean"
+            android:defaultValue="false"/>
+    </fragment>
+</navigation>

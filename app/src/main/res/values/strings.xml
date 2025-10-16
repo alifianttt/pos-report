@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">baseApp</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_screen_list">Uang Masuk</string>
+    <string name="title_screen_report">Buat Laporan</string>
+    <string name="title_button_create_report">Buat Daftar Lapooran</string>
+    <string name="title_text_destination">Masuk Ke</string>
+    <string name="label_from_text">Dari</string>
+    <string name="label_amount">Jumlah</string>
+    <string name="label_notes">Keterangan</string>
+    <string name="label_type">Jenis</string>
+    <string name="label_more_info">Lebih Tahu</string>
+    <string name="label_photo_cek">Foto Kwitansi</string>
+    <string name="button_label_edit">Ubah</string>
+    <string name="button_label_delete">Hapus</string>
+    <string name="button_label_save">Simpan</string>
+    <string name="button_label_change">Ubah</string>
+</resources>
